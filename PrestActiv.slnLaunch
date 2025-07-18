@@ -1,0 +1,51 @@
+[
+  {
+    "Name": "Nouveau profil",
+    "Projects": [
+      {
+        "Path": "ClientMS\\ClientMS.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TestAuth\\TestAuth.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Fournisseur\\Fournisseur.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ProfilMS\\ProfilMS.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "MissionMS\\MissionMS.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CvExtractionService\\CvExtractionService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CraMicroService\\CraMicroService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "DocumentProcessorServiceMS\\DocumentProcessorService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ContratMS\\ContratMS.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FacturationMS\\FacturationMS.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "DocumentsMS\\DocumentsMS.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
