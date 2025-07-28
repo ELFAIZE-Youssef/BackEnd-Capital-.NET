@@ -1,0 +1,6 @@
+@DocumentsMS_HostAddress = http://localhost:5039
+
+GET {{DocumentsMS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
