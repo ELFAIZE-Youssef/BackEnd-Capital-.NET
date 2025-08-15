@@ -1,0 +1,6 @@
+@CraMicroService_HostAddress = http://localhost:9999
+
+GET {{CraMicroService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
