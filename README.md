@@ -146,17 +146,35 @@ This project is licensed under the MIT License.
 
 ---
 
-## 👨‍💻 Author
+## 👥 Authors
 
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/KhairatMouhcine?v=4" width="100px" style="border-radius: 50%;" />
-  <h3>KhairatMouhcine</h3>
-  <p>
-    <a href="https://github.com/KhairatMouhcine">
-      <img src="https://img.shields.io/badge/GitHub-KhairatMouhcine-black?style=flat&logo=github" />
-    </a>
-    <a href="mailto:khairatmouhcine125@gmail.com">
-      <img src="https://img.shields.io/badge/Email-khairatmouhcine125@gmail.com-red?style=flat&logo=gmail" />
-    </a>
-  </p>
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/KhairatMouhcine">
+          <img src="https://avatars.githubusercontent.com/KhairatMouhcine?v=4" width="100px;" alt="KHAIRAT Mouhcine"/><br />
+          <sub><b>KHAIRAT Mouhcine</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/MessaoudiAya">
+          <img src="https://avatars.githubusercontent.com/MessaoudiAya?v=4" width="100px;" alt="MessaoudiAya"/><br />
+          <sub><b>MessaoudiAya</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/Bassma02">
+          <img src="https://avatars.githubusercontent.com/Bassma02?v=4" width="100px;" alt="Bassma02"/><br />
+          <sub><b>Bassma02</b></sub>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/ELFAIZE-Youssef">
+          <img src="https://avatars.githubusercontent.com/ELFAIZE-Youssef?v=4" width="100px;" alt="ELFAIZE Youssef"/><br />
+          <sub><b>ELFAIZE Youssef</b></sub>
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
